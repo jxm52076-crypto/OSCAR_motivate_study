@@ -1,0 +1,9 @@
+*.exe
+*.pdb
+*.bak
+*.tmp
+journal.xml*
+tests/*.png
+.vs/
+bin/
+obj/
